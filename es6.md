@@ -20,6 +20,7 @@ hoge.find(v => x > 2)
 function sum(x, y = 5, z = 8) {
   return x + y + z
 }
+```
 
 # 可変引数
 ```.js
