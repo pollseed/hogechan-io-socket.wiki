@@ -47,3 +47,15 @@ hoge = {
   }
 }
 ```
+
+# thisの所在
+```.js
+const HTTP = require('http'), PORT = 3000;
+var server = HTTP.Server(app);
+server.listen(PORT, () => {
+  
+  // ここにあるthisはfunction時の引数
+  // よって、serverを呼んでやる必要があるわけだ。ES5まではthisに入ってきたがその辺の挙動がちゃう
+  console.log(server.address().port);
+}
+```
