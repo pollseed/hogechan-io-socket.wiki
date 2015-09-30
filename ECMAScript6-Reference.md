@@ -63,7 +63,12 @@ server.listen(PORT, () => {
 
 # mapについて
 ```.js
+// 無い場合→undefined
 var m = new Map();
 m.set(1, "hoge");
 console.log(m.get(2)); // undefined
+
+// 初期化挿入
+var m = new Map().set(1, "hoge").set(2, "fuga").set(3, "piyo");
+console.log(m.get(2)); // "fuga"
 ```
